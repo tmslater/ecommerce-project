@@ -4,57 +4,258 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tyler Morgan</title>
-    <link rel="stylesheet" href="style.css"><script src="https://kit.fontawesome.com/9b9d00df42.js" crossorigin="anonymous"></script>
-
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/9b9d00df42.js" crossorigin="anonymous"></script>
 </head>
 <body>
-<section id="about-me">
-    <nav>
-        <div class="personal__logo">Tyler Morgan</div>
-        <ul class="nav__link--list">
-            <li>
-                <a href="#" class="nav__link--anchor link__hover-effect link__hover-effect--black">Languages</a>
-            </li>
-            <li>
-                <a href="#" class="nav__link--anchor link__hover-effect link__hover-effect--black">Projects</a>
-            </li>
-            <li>
-                <a href="#" class="nav__link--anchor nav__link--anchor-primary">Contact</a>
-            </li>
-        </ul>
-    </nav>
-    <div class="flex flex-1">
-    <div class="about-me__info row">
-    <div class= "about-me__info--container">
-    <figure class="about-me__picture--mask">
-      <img src="./assets/me.jpeg" class="about-me__picture" alt="Picture of me!">
-      </figure>  
-            <h1 class="about-me__info--title">
-        Hey! I'm <span class="text--purple">Tyler Morgan</span>
-    </h1>
-    <p class="about-me__info--para">
-        I'm a passionate <strong class="text--purple" >frontend software developer</strong> with experience in creating web applications.
-    </p>
-    <div class="about-me__links">
-    <a href="" class="about-me__link">
-    <i class="fa-brands fa-linkedin"></i>
-    </a>
-    <a href="" class="about-me__link">
-    <i class="fa-brands fa-github"></i>
-    </a>
-    <a href="" class="about-me__link">
-    <i class="fa-solid fa-envelope"></i>
-    </a>
-    <a href="" class="about-me__link">
-    <i class="fa-solid fa-file-pdf"></i>
-    </a>
-   </div>
-   </div>
-    <figure class="about-me__img--container">
-        <img src="./assets/undraw_websites.svg" alt="">
-    </figure>
-    
-    
-</section>
+    <section id="about-me">
+        <nav>
+            <div class="personal__logo">Tyler Morgan</div>
+            <ul class="nav__link--list">
+                <li class="nav__link">
+                    <a href="#languages" class="nav__link--anchor link__hover--effect">Languages</a>
+                </li>
+                <li class="nav__link">
+                    <a href="#projects" class="nav__link--anchor link__hover--effect">Projects</a>
+                </li>
+                <li class="nav__link">
+                    <a href="mailto:tylercar18@gmail.com" class="nav__link--anchor nav__link--anchor-primary">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="flex flex-1">
+            <div class="about-me__info row">
+                <div class="about-me__info--container">
+                    <figure class="about-me__picture--mask">
+                        <img src="./assets/me.jpeg" class="about-me__picture" alt="Picture of me!">
+                    </figure>
+                    <h1 class="about-me__info--title">
+                        Hey! I'm <span class="text--purple">Tyler Morgan</span><span>&nbsp;</span><span class="wave">👋</span>
+                    </h1>
+                    <p class="about-me__info--para">
+                        I'm a passionate <strong class="text--purple">frontend software developer</strong> with experience in creating web applications.
+                    </p>
+                    <div class="about-me__links">
+                        <a href="" class="about-me__link">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a href="" class="about-me__link">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="" class="about-me__link">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="./assets/Example Resume.pdf" download class="about-me__link">
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                    </div>
+                </div>
+                <figure class="about-me__img--container">
+                    <img src="./assets/undraw_websites.svg" alt="Web development illustration">
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="container">
+            <div class="row">
+                <h2>Why choose <span class="purple-letter">library?</span></h2>
+                <div class="highlight__wrapper">
+                    <div class="highlight">
+                        <div class="highlight__img">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="highlight__subtitle">Easy and Quick</h3>
+                        <p class="highlight__para">Get access to the book you purchase instantly.</p>
+                    </div>
+                    <div class="highlight">
+                        <div class="highlight__img">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3 class="highlight__subtitle">Large Collection</h3>
+                        <p class="highlight__para">Browse a wide variety of titles across many categories.</p>
+                    </div>
+                    <div class="highlight">
+                        <div class="highlight__img">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <h3 class="highlight__subtitle">Affordable</h3>
+                        <p class="highlight__para">Find high-quality books at prices that fit your budget.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="languages">
+        <div class="container">
+            <div class="row">
+                <h1 class="section__title">This is my <span class="text--purple">technology stack</span></h1>
+                <div class="language__list">
+                    <div class="language">
+                        <figure class="language__img--wrapper">
+                            <img src="./assets/html.svg" alt="HTML" class="language__img">
+                        </figure>
+                        <span class="language__name">HTML</span>
+                    </div>
+                    <div class="language">
+                        <figure class="language__img--wrapper">
+                            <img src="https://cdn.iconscout.com/icon/free/png-256/css-131-722685.png" alt="CSS" class="language__img">
+                        </figure>
+                        <span class="language__name">CSS</span>
+                    </div>
+                    <div class="language">
+                        <figure class="language__img--wrapper">
+                            <img src="https://cdn.iconscout.com/icon/free/png-256/javascript-1-225993.png" alt="JavaScript" class="language__img">
+                        </figure>
+                        <span class="language__name">JavaScript</span>
+                    </div>
+                    <div class="language">
+                        <figure class="language__img--wrapper">
+                            <img src="https://cdn.iconscout.com/icon/free/png-256/typescript-3521774-2945272.png" alt="TypeScript" class="language__img">
+                        </figure>
+                        <span class="language__name">TypeScript</span>
+                    </div>
+                    <div class="language">
+                        <figure class="language__img--wrapper">
+                            <img src="https://cdn.iconscout.com/icon/free/png-256/vue-282497.png" alt="Vue" class="language__img">
+                        </figure>
+                        <span class="language__name">Vue</span>
+                    </div>
+                    <div class="language">
+                        <figure class="language__img--wrapper">
+                            <img src="https://cdn.iconscout.com/icon/free/png-256/nuxt-dot-js-3628959-3030184.png" alt="Nuxt.js" class="language__img">
+                        </figure>
+                        <span class="language__name">Nuxt.js</span>
+                    </div>
+                    <div class="language">
+                        <figure class="language__img--wrapper">
+                            <img src="https://cdn.iconscout.com/icon/free/png-256/react-3-1175109.png" alt="React" class="language__img">
+                        </figure>
+                        <span class="language__name">React</span>
+                    </div>
+                    <div class="language">
+                        <figure class="language__img--wrapper">
+                            <img src="https://mobx.js.org/img/mobx.png" alt="MobX" class="language__img">
+                        </figure>
+                        <span class="language__name">MobX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+            <div class="container">
+                <div class="row">
+                    <h1 class="section__title">Here are some of my <span class="text--purple">projects</span></h1>
+                    <ul class="project__list">
+                        <li class="project">
+                            <div class="project__wrapper">
+                                <img src="./assets/loopit.png" class="project__img" alt="Loopit project screenshot">
+                                <div class="project__description">
+                                    <h3 class="project__description--title">Car sales project</h3>
+                                    <h4 class="project__description--subtitle">HTML, CSS, JavaScript, Vue, Vuex</h4>
+                                    <p class="project__description--para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+                                    <div class="project__description--links">
+                                        <a href="https://www.github.com/yourlink" class="project__description--link" target="_blank">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                        <a href="https://www.yourwebsite.com" class="project__description--link" target="_blank">
+                                            <i class="fas fa-link"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="project">
+                            <div class="project__wrapper">
+                                <img src="./assets/loopit.png" class="project__img" alt="Second project screenshot">
+                                <div class="project__description">
+                                    <h3 class="project__description--title">E-commerce store</h3>
+                                    <h4 class="project__description--subtitle">HTML, CSS, JavaScript</h4>
+                                    <p class="project__description--para">A storefront layout with product cards, navigation, and responsive sections.</p>
+                                    <div class="project__description--links">
+                                        <a href="https://www.github.com/yourlink" class="project__description--link" target="_blank">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                        <a href="https://www.yourwebsite.com" class="project__description--link" target="_blank">
+                                            <i class="fas fa-link"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="project">
+                            <div class="project__wrapper">
+                                <img src="./assets/loopit.png" class="project__img" alt="Third project screenshot">
+                                <div class="project__description">
+                                    <h3 class="project__description--title">Portfolio website</h3>
+                                    <h4 class="project__description--subtitle">HTML, CSS</h4>
+                                    <p class="project__description--para">A personal portfolio with hover effects, project overlays, and clean section-based design.</p>
+                                    <div class="project__description--links">
+                                        <a href="https://www.github.com/yourlink" class="project__description--link" target="_blank">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                        <a href="https://www.yourwebsite.com" class="project__description--link" target="_blank">
+                                            <i class="fas fa-link"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            
+            </div>
+    </section>
+    <footer>
+        <div class="footer__row">
+            <a href="#" class="footer__anchor">
+                <figure class="footer__logo>">
+                    <img src="./assets/logo.svg" class="footer__logo--img"
+                    alt="">
+                </figure>
+                <span class="footer__logo--popper"
+                >top
+                <i class="fa-solid fa-arrow-up"></i>
+            </span>
+            </a>
+            <div class="footer__social--list">
+                <a href="http://www.google.com" target="_blank" class="
+                    footer__social--link
+                    link__hover--effect
+                    link__hover-effect--white
+                    "target="_blank">Github</a>
+                    
+                    <a href="http://www.google.com" target="_blank" class="
+                    footer__social--link
+                    link__hover--effect
+                    link__hover-effect--white
+                    "target="_blank">LinkedIn</a> 
+                    
+                    <a href="mailto:tylercar18@gmail.com" target="_blank" class="
+                    footer__social--link
+                    link__hover--effect
+                    link__hover-effect--white
+                    "target="_blank">Email</a>
+                    
+                    <a href="./assets/Example Resume.pdf" target="_blank" class="
+                    footer__social--link
+                    link__hover--effect
+                    link__hover-effect--white
+                    "target="_blank">Resume</a>
+                </a>
+            </div>   
+        </div>
+        <div class="footer__copyright">Copyright © 2026 All rights reserved.
+
+        </div>
+    </footer>
 </body>
 </html>
+                    
+                    
+                  
